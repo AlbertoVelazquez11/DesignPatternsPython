@@ -1,0 +1,17 @@
+{
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/__pycache__": true,
+        "**/__init__.py": true,
+        ".mypy_cache": true,
+        ".vscode": true,
+        ".pytest_cache": true,
+        ".ruff_cache": true,
+        ".venv": true
+    },
+    "explorerExclude.backup": {}
+}
